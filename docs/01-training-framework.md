@@ -1,263 +1,75 @@
 # BELU WTP & UTILITY TRAINING MASTER
-## Training Framework — Advanced | Rev 00 | Draft
+## Advanced Training Framework / Khung chương trình đào tạo nâng cao
+**Document ID / Mã tài liệu:** BELU-WTP-TRN-001 | **Revision / Phiên bản:** 01 | **Status / Trạng thái:** Draft for technical review / Dự thảo chờ thẩm định kỹ thuật
 
-## 1. Mục tiêu đào tạo
-Sau chương trình, học viên có thể:
-1. **Understand:** Giải thích được nguyên lý vật lý, hóa học và công nghệ xử lý nước.
-2. **Measure:** Lấy mẫu, đo, đọc và đánh giá dữ liệu đúng phương pháp.
-3. **Operate:** Vận hành thiết bị theo SOP, điều kiện thiết kế và giới hạn được phê duyệt.
-4. **Troubleshoot:** Nhận diện cơ chế hư hỏng, phân tích nguyên nhân gốc và triển khai CAPA.
-5. **Optimize:** Tối ưu chất lượng, độ tin cậy, nước, hóa chất, năng lượng và chi phí.
+## 1. Training objectives / Mục tiêu đào tạo
+- **Understand / Hiểu:** Explain water physics, chemistry and treatment mechanisms. / Giải thích vật lý nước, hóa học nước và cơ chế xử lý.
+- **Measure / Đo lường:** Collect representative samples, perform tests and validate data. / Lấy mẫu đại diện, thực hiện phép đo và xác nhận dữ liệu.
+- **Operate / Vận hành:** Operate equipment within approved procedures and limits. / Vận hành thiết bị theo quy trình và giới hạn đã phê duyệt.
+- **Troubleshoot / Xử lý sự cố:** Diagnose failure mechanisms and implement verified CAPA. / Chẩn đoán cơ chế hư hỏng và triển khai CAPA có xác minh.
+- **Optimize / Tối ưu:** Improve quality, reliability, water, chemical and energy performance. / Cải thiện chất lượng, độ tin cậy, hiệu suất nước, hóa chất và năng lượng.
 
-## 2. Đối tượng và cấp độ năng lực
-| Level | Đối tượng | Kết quả năng lực |
+## 2. Learner levels / Cấp độ học viên
+| Level / Cấp độ | Target roles / Đối tượng | Expected competency / Năng lực đầu ra |
 |---|---|---|
-| L1 — Foundation | Nhân viên mới, operator mới | Hiểu quy trình, thuật ngữ, thiết bị, thông số và an toàn cơ bản |
-| L2 — Operation | Operator có kinh nghiệm | Vận hành, lấy mẫu, đo, điều chỉnh trong giới hạn được phép, xử lý bất thường thông thường |
-| L3 — Engineering | Senior operator, supervisor, engineer | Phân tích dữ liệu, tính toán, RCA, tối ưu và quản lý hiệu suất |
+| L1 Foundation / Nền tảng | New operators and technicians / Nhân viên vận hành, kỹ thuật viên mới | Explain process flow, basic terms, equipment purpose and safety / Giải thích dòng công nghệ, thuật ngữ, chức năng thiết bị và an toàn |
+| L2 Operation / Vận hành | Qualified operators / Nhân viên vận hành đã được đào tạo | Sample, test, operate and respond to routine deviations / Lấy mẫu, đo, vận hành và xử lý sai lệch thông thường |
+| L3 Engineering / Kỹ thuật | Senior operators, supervisors, engineers / Nhân viên cao cấp, giám sát, kỹ sư | Calculate, analyze trends, lead RCA and optimize systems / Tính toán, phân tích xu hướng, chủ trì RCA và tối ưu hệ thống |
 
-## 3. Curriculum — 5 phần, 20 module
+## 3. Curriculum — 5 parts, 20 modules / Chương trình — 5 phần, 20 mô-đun
 
-### PART 1 — SCIENTIFIC FOUNDATION
-**M01. WTP & Utility System Overview**
-- Phân biệt WTP, WWTP, Process Water, Utility Water.
-- Water source, water demand, water consumption, water loss.
-- Raw water, treated water, permeate, concentrate, makeup water, condensate.
-- PFD, P&ID, water flow diagram, system boundary, sampling point.
-- Vai trò chất lượng nước đối với sản phẩm, thiết bị và chi phí.
+### PART 1 — SCIENTIFIC FOUNDATION / PHẦN 1 — NỀN TẢNG KHOA HỌC
+1. **M01 WTP & Utility System Overview / Tổng quan hệ thống WTP & Utility:** process boundaries, water sources, water balance, PFD/P&ID and sampling points. / Ranh giới công nghệ, nguồn nước, cân bằng nước, PFD/P&ID và điểm lấy mẫu.
+2. **M02 Water Physics / Vật lý nước:** molecular structure, density, viscosity, solubility, gas dissolution and thermal properties. / Cấu trúc phân tử, khối lượng riêng, độ nhớt, độ hòa tan, khí hòa tan và tính chất nhiệt.
+3. **M03 General Chemistry / Hóa học đại cương:** atoms, ions, bonding, mole, molar mass, equivalents, reactions and stoichiometry. / Nguyên tử, ion, liên kết, mol, khối lượng mol, đương lượng, phản ứng và tỷ lượng.
+4. **M04 Water Chemistry & Equilibrium / Hóa học nước và cân bằng:** pH, alkalinity, hardness, carbonate system, Ksp, scaling, redox and ionic balance. / pH, độ kiềm, độ cứng, hệ carbonate, Ksp, cáu cặn, oxy hóa–khử và cân bằng ion.
+5. **M05 Water Analysis & Laboratory QA/QC / Phân tích nước và QA/QC:** sampling, preservation, analytical methods, calibration, uncertainty and result validation. / Lấy mẫu, bảo quản, phương pháp phân tích, hiệu chuẩn, độ không đảm bảo và xác nhận kết quả.
 
-**M02. Water Physics**
-- Cấu trúc phân tử H2O, hydrogen bonding.
-- Density, viscosity, surface tension, specific gravity.
-- Solubility, gas solubility, vapor pressure, boiling point.
-- Heat capacity, latent heat, temperature effect.
-- Dissolved gases: O2, CO2, H2S.
+### PART 2 — WATER TREATMENT TECHNOLOGY / PHẦN 2 — CÔNG NGHỆ XỬ LÝ NƯỚC
+6. **M06 Coagulation, Flocculation & Sedimentation / Keo tụ, tạo bông và lắng:** colloids, zeta potential, coagulants, polymers, jar test and sludge. / Hạt keo, thế zeta, chất keo tụ, polymer, jartest và bùn.
+7. **M07 Multimedia Filter & Activated Carbon / Lọc đa vật liệu và than hoạt tính:** filtration, backwash, adsorption, EBCT and breakthrough. / Lọc, rửa ngược, hấp phụ, EBCT và xuyên thủng lớp hấp phụ.
+8. **M08 Ion Exchange & Softener / Trao đổi ion và làm mềm:** resin chemistry, capacity, leakage, regeneration and fouling. / Hóa học resin, dung lượng, leakage, hoàn nguyên và fouling.
+9. **M09 Reverse Osmosis / Thẩm thấu ngược:** membrane transport, recovery, rejection, flux, scaling, fouling, normalization and CIP. / Vận chuyển qua màng, recovery, rejection, flux, cáu cặn, fouling, chuẩn hóa và CIP.
+10. **M10 UV, Disinfection & Microbiology / UV, khử trùng và vi sinh:** microbial control, chlorine chemistry, CT, UV dose and AOP. / Kiểm soát vi sinh, hóa học chlorine, CT, liều UV và AOP.
 
-**M03. General Chemistry for Water Treatment**
-- Atomic structure, proton, neutron, electron, atomic number.
-- Atomic/molecular/formula mass, mole, molar mass, Avogadro constant.
-- Ionic/covalent bond, ion, cation, anion, valence, oxidation state.
-- Chemical equation balancing, stoichiometry.
-- Equivalent, equivalent weight, normality, molarity.
-- Acid-base, precipitation, oxidation-reduction, hydrolysis, complexation.
-- Unit conversion: mg/L, ppm, mmol/L, meq/L, mg/L as CaCO3.
+### PART 3 — UTILITY WATER SYSTEMS / PHẦN 3 — HỆ THỐNG NƯỚC UTILITY
+11. **M11 Boiler Water Treatment / Xử lý nước lò hơi:** feedwater, drum chemistry, scale, corrosion, blowdown and steam purity. / Nước cấp, hóa học bao hơi, cáu cặn, ăn mòn, xả đáy và độ tinh khiết hơi.
+12. **M12 Steam & Condensate / Hơi và nước ngưng:** steam properties, traps, flash steam, condensate recovery and energy balance. / Tính chất hơi, bẫy hơi, flash steam, thu hồi nước ngưng và cân bằng năng lượng.
+13. **M13 Cooling Tower / Tháp giải nhiệt:** heat rejection, range, approach, COC, scaling, corrosion and biofouling. / Thải nhiệt, range, approach, COC, cáu cặn, ăn mòn và fouling sinh học.
+14. **M14 Grasso & Refrigeration / Grasso và hệ thống lạnh:** refrigeration cycle, compressor, condenser, COP, kW/TR and heat recovery. / Chu trình lạnh, máy nén, dàn ngưng, COP, kW/TR và thu hồi nhiệt.
 
-**M04. Water Chemistry & Equilibrium**
-- Dissociation, ionic strength, ion activity.
-- Chemical equilibrium, reaction kinetics, Ksp, common-ion effect.
-- pH, pOH, pKa, pKb, acidity, alkalinity, buffer capacity.
-- Carbonate equilibrium: CO2/H2CO3/HCO3-/CO3(2-).
-- Hardness, alkalinity, silica, sulfate, chloride, iron, manganese.
-- Supersaturation, precipitation, dissolution, scaling.
-- LSI, RSI, CCPP: meaning, assumptions and limitations.
-- Charge balance and ionic speciation.
+### PART 4 — OPERATION & CONTROL / PHẦN 4 — VẬN HÀNH VÀ ĐIỀU KHIỂN
+15. **M15 Equipment & Instrumentation / Thiết bị và đo lường:** pumps, valves, piping, flow/pressure instruments and analyzers. / Bơm, van, đường ống, thiết bị đo lưu lượng/áp suất và thiết bị phân tích.
+16. **M16 Automation & Process Control / Tự động hóa và điều khiển:** PLC, SCADA, PID, alarms, interlocks and fail-safe. / PLC, SCADA, PID, cảnh báo, liên động và trạng thái an toàn khi lỗi.
+17. **M17 SOP, Sampling & Chemical Safety / SOP, lấy mẫu và an toàn hóa chất:** work procedures, SDS/COA, PPE, LOTO and emergency response. / Quy trình công việc, SDS/COA, PPE, LOTO và ứng phó khẩn cấp.
 
-**M05. Water Analysis & Laboratory QA/QC**
-- Grab/composite sampling, sampling plan and representative samples.
-- Sample containers, preservation, holding time and contamination control.
-- Analytical methods and method selection.
-- Calibration, verification, blank, duplicate, standard and control sample.
-- Accuracy, precision, repeatability, detection/quantification limit.
-- Measurement uncertainty, online-vs-laboratory cross-check.
-- Result validation, outlier investigation and laboratory QA/QC.
+### PART 5 — TROUBLESHOOTING & OPTIMIZATION / PHẦN 5 — XỬ LÝ SỰ CỐ VÀ TỐI ƯU
+18. **M18 Troubleshooting, RCA, FMEA & CAPA / Chẩn đoán sự cố, RCA, FMEA và CAPA:** evidence-based diagnosis and effectiveness verification. / Chẩn đoán dựa trên bằng chứng và xác minh hiệu lực hành động.
+19. **M19 Engineering Calculations & Balances / Tính toán kỹ thuật và cân bằng:** water, chemical, salt, mass, energy and heat balances. / Cân bằng nước, hóa chất, muối, khối lượng, năng lượng và nhiệt.
+20. **M20 Utility Optimization / Tối ưu Utility:** water and energy saving, reliability, LCC, TCO, ROI and sustaining controls. / Tiết kiệm nước và năng lượng, độ tin cậy, LCC, TCO, ROI và kiểm soát duy trì.
 
-### PART 2 — WATER TREATMENT TECHNOLOGY
-**M06. Coagulation, Flocculation & Sedimentation**
-- Colloid, surface charge, zeta potential.
-- Coagulation vs flocculation; charge neutralization, sweep flocculation, polymer bridging.
-- PAC, alum, ferric salts and polymer selection.
-- Jar test, pH window, alkalinity demand, mixing energy and settling.
-- Sludge production, dewatering and process troubleshooting.
+## 4. Standard lesson architecture / Cấu trúc chuẩn của mỗi bài học
+Each module must include measurable objectives, prerequisites, bilingual definitions, scientific principles, process mechanisms, equipment, parameters, formulas with worked examples, measurement and QA/QC, approved limits, troubleshooting, practical exercises, assessments and references. / Mỗi mô-đun phải có mục tiêu đo lường được, kiến thức tiên quyết, định nghĩa song ngữ, nguyên lý khoa học, cơ chế công nghệ, thiết bị, thông số, công thức kèm ví dụ, đo lường và QA/QC, giới hạn đã duyệt, xử lý sự cố, bài tập thực hành, đánh giá và tài liệu tham khảo.
 
-**M07. Multimedia Filter & Activated Carbon**
-- Filtration mechanisms, media grading, effective size, uniformity coefficient, bed depth.
-- Hydraulic loading, head loss, breakthrough, channeling.
-- Backwash rate, bed expansion and rinse-to-service criteria.
-- Activated carbon adsorption, adsorption isotherm, iodine number, BET area, EBCT.
-- Carbon exhaustion, chlorine breakthrough and carbon hygiene.
+## 5. Training delivery / Tổ chức đào tạo
+Suggested allocation: 30% theory, 30% calculations/data cases and 40% supervised field practice. / Tỷ lệ đề xuất: 30% lý thuyết, 30% tính toán/tình huống dữ liệu và 40% thực hành có giám sát. Adjust by role and risk; this does not replace mandatory safety qualifications. / Điều chỉnh theo vị trí và rủi ro; không thay thế chứng chỉ hoặc đào tạo an toàn bắt buộc.
 
-**M08. Ion Exchange & Softener**
-- Cation/anion exchange, SAC/WAC/SBA/WBA resin.
-- Selectivity, operating capacity, total capacity, leakage and exhaustion.
-- Regeneration chemistry, brine concentration, brine draw, rinse stages.
-- Resin fouling, oxidation, attrition, crosslinking and troubleshooting.
-- Hardness loading and regeneration efficiency calculations.
-
-**M09. Reverse Osmosis — RO**
-- Osmosis, membrane transport, osmotic pressure and NDP.
-- Feed, permeate, concentrate; recovery, salt rejection and salt passage.
-- Flux, crossflow, concentration polarization.
-- Pretreatment, SDI15, chlorine control and membrane compatibility.
-- Scaling, particulate/organic/biofouling, compaction and integrity.
-- Normalization, performance trending, CIP diagnosis and validation.
-- Membrane array, pressure vessel, interconnector and O-ring.
-
-**M10. UV, Disinfection & Microbiology**
-- Microorganisms, biofilm, ATP and microbiological indicators.
-- Disinfection vs sterilization.
-- Chlorine chemistry: HOCl/OCl-, free/combined/total chlorine, demand and residual.
-- CT concept, contact time and disinfection conditions.
-- UV dose, intensity, UVT, lamp aging and reactor validation.
-- Ozone, AOP and hydroxyl radical fundamentals.
-
-### PART 3 — UTILITY WATER SYSTEMS
-**M11. Boiler Water Treatment**
-- Boiler cycle and water/steam chemistry.
-- Feedwater, drum water, makeup, blowdown and condensate.
-- Scale, corrosion, oxygen attack, CO2 corrosion, caustic-related damage.
-- Deaerator, oxygen scavenger, phosphate and alkalinity control.
-- Foaming, priming, carryover, steam purity and steam quality.
-- Blowdown control, heat transfer and boiler efficiency.
-- Boiler chemistry limits must be pressure-, design- and OEM-specific.
-
-**M12. Steam & Condensate System**
-- Saturated/superheated steam, pressure-temperature relation.
-- Enthalpy, dryness fraction, steam purity.
-- Steam distribution, pressure drop, insulation and heat loss.
-- Steam traps, flash steam and condensate recovery.
-- Condensate contamination, return ratio and leak survey.
-- Steam/condensate mass and energy balance.
-
-**M13. Cooling Tower Water Treatment**
-- Heat rejection, evaporation, drift, blowdown and makeup.
-- Range, approach, wet-bulb temperature and effectiveness.
-- Cycles of concentration and conductivity control.
-- Scaling, corrosion, biofouling and microbiological control.
-- Chemical treatment program and blowdown optimization.
-- Water balance, heat balance and cooling performance.
-
-**M14. Grasso & Refrigeration**
-- Refrigeration cycle: evaporator, compressor, condenser, expansion device.
-- Refrigerant properties and operating envelope.
-- Condensing pressure/temperature, condenser approach and heat rejection.
-- Cooling load, COP, kW/TR and energy performance.
-- Condenser fouling, cooling water flow and heat transfer.
-- Heat recovery opportunities and operational risk controls.
-
-### PART 4 — OPERATION & CONTROL
-**M15. Equipment, Piping & Instrumentation**
-- Centrifugal/positive-displacement pumps, pump curve, operating point, NPSH.
-- Valves, strainers, tanks, pressure vessels, heat exchangers and piping.
-- Flowmeters, pressure/DP transmitters, level and temperature instruments.
-- pH, conductivity, ORP, turbidity and chlorine analyzers.
-- Range, span, accuracy, resolution, calibration and verification.
-- Instrument failure modes and signal plausibility checks.
-
-**M16. Automation & Process Control**
-- Open-loop/closed-loop, feedback/feedforward.
-- PV, SP, MV, PID, deadband and control limits.
-- PLC, HMI, SCADA, data historian and trend.
-- Alarm, trip, permissive, interlock and fail-safe state.
-- Control narratives, cause-and-effect and loop checks.
-- Sensor failure, communication failure and manual fallback.
-
-**M17. SOP, Sampling & Chemical Safety**
-- Daily checklist, startup, shutdown, normal and abnormal operation.
-- Sampling, field testing, lab testing and record keeping.
-- Chemical receiving, storage, preparation, dilution and dosing calibration.
-- SDS, COA, PPE, segregation and chemical compatibility.
-- LOTO, confined space, work at height and pressure safety.
-- Spill response, exposure response, eyewash and emergency shower.
-- Emergency response and escalation criteria.
-
-### PART 5 — TROUBLESHOOTING & OPTIMIZATION
-**M18. Troubleshooting, RCA, FMEA & CAPA**
-- Symptom, failure mode, failure mechanism and root cause.
-- 5 Why, Fishbone, Pareto, fault tree and FMEA.
-- Diagnostic sequence: confirm → collect data → classify mechanism → test cause → correct → verify.
-- WTP, filter, carbon, softener, RO, boiler, condensate and cooling tower case studies.
-- Containment, corrective action, preventive action and effectiveness check.
-
-**M19. Engineering Calculations & Balances**
-- Water, chemical, salt, solids, energy and heat balance.
-- RO recovery/rejection/normalized performance.
-- Softener capacity, hardness loading and regeneration.
-- Chemical active content, dilution, dosage and consumption.
-- Boiler blowdown, condensate return and steam balance.
-- Cooling tower evaporation, drift, blowdown and COC.
-- Specific energy, chemical intensity, water intensity and removal efficiency.
-- Data reconciliation, unit consistency and uncertainty.
-
-**M20. Utility Optimization & Continuous Improvement**
-- Water reuse and recovery, leak reduction and water mapping.
-- RO optimization within membrane design constraints.
-- Chemical optimization and dose-response validation.
-- Boiler blowdown and condensate recovery optimization.
-- Cooling tower COC and heat-transfer optimization.
-- Energy efficiency, heat recovery and waste minimization.
-- Reliability, preventive/predictive maintenance and asset life.
-- Baseline, normalized saving, LCC, TCO, payback and ROI.
-- Project verification and sustaining controls.
-
-## 4. Standard learning architecture for every module
-Mỗi module phải có đủ:
-1. Learning objectives — mục tiêu đầu ra đo lường được.
-2. Prerequisites — kiến thức tiên quyết.
-3. Definitions — thuật ngữ Anh–Việt và định nghĩa.
-4. Scientific principles — nguyên lý khoa học.
-5. Process mechanism — cơ chế trong hệ thống.
-6. Equipment — cấu tạo, chức năng, giới hạn thiết bị.
-7. Parameters — thông số, đơn vị, ý nghĩa và tác động.
-8. Formula — công thức, biến số, đơn vị, điều kiện áp dụng, ví dụ.
-9. Measurement — sampling, test method, instrument, QA/QC.
-10. Operating control — normal/alert/action/shutdown theo tài liệu được duyệt.
-11. Troubleshooting — symptom, mechanism, causes, checks, corrective actions.
-12. Practical exercise — bài tập hoặc thực hành tại hiện trường.
-13. Assessment — câu hỏi, bài tính, quan sát thực hành.
-14. References — OEM, standard, method, SDS/COA và site documents.
-
-## 5. Training delivery model
-Tỷ lệ thiết kế tham khảo:
-- 30% classroom/theory.
-- 30% calculation, data interpretation and case study.
-- 40% supervised field practice.
-
-Tỷ lệ phải điều chỉnh theo vị trí công việc và rủi ro công đoạn. Không thay thế đào tạo an toàn bắt buộc hoặc qualification theo quy định.
-
-## 6. Competency assessment
-| Assessment element | Suggested weighting |
+## 6. Competency assessment / Đánh giá năng lực
+| Assessment / Hạng mục | Suggested weight / Trọng số |
 |---|---:|
-| Knowledge test | 25% |
-| Engineering calculations | 20% |
-| Field operation demonstration | 30% |
-| Troubleshooting case | 15% |
-| Safety and SOP compliance | 10% |
+| Knowledge test / Kiểm tra kiến thức | 25% |
+| Engineering calculations / Tính toán kỹ thuật | 20% |
+| Field demonstration / Thực hành hiện trường | 30% |
+| Troubleshooting case / Tình huống sự cố | 15% |
+| Safety and SOP compliance / An toàn và tuân thủ SOP | 10% |
 
-Ngưỡng đạt nội bộ có thể đề xuất ≥80/100, nhưng phần an toàn phải đạt riêng và không được bù điểm. Chỉ người được đánh giá thực hành đạt và được phân quyền mới được vận hành độc lập.
+An internal pass mark of at least 80/100 may be used, but safety-critical requirements must pass independently. Only authorized personnel may operate independently. / Có thể áp dụng ngưỡng đạt nội bộ tối thiểu 80/100, nhưng yêu cầu an toàn trọng yếu phải đạt riêng. Chỉ nhân sự được phân quyền mới được vận hành độc lập.
 
-## 7. Required deliverables
-1. Training Manual — giáo trình 20 module.
-2. Technical Glossary — từ điển thuật ngữ Anh–Việt.
-3. Parameter Master — danh mục thông số và cách kiểm soát.
-4. SOP Library — SOP theo hệ thống và thiết bị.
-5. Troubleshooting Manual — sự cố và hướng dẫn chẩn đoán.
-6. Calculation Workbook — bài tập và công cụ tính.
-7. Practical Checklist — checklist kỹ năng thực hành.
-8. Assessment Bank — câu hỏi và tình huống.
-9. Competency Matrix — ma trận năng lực theo vị trí.
-10. KPI & Dashboard Guide — đo lường và báo cáo hiệu suất.
+## 7. Site validation / Xác minh tại nhà máy
+Review approved PFD/P&ID, datasheets, OEM manuals, membrane and resin specifications, boiler pressure, cooling metallurgy, chemical COA/SDS, regulations, permits, actual operating data, laboratory results, alarm history and maintenance records. / Rà soát PFD/P&ID, datasheet, tài liệu OEM, thông số màng và resin, áp suất boiler, vật liệu hệ cooling, COA/SDS hóa chất, quy định, giấy phép, dữ liệu vận hành, kết quả lab, lịch sử cảnh báo và hồ sơ bảo trì.
 
-## 8. Site-specific validation requirements
-Trước khi ban hành, phải thu thập và đối chiếu:
-- Approved PFD, P&ID, line list, equipment list.
-- Datasheet và OEM manuals của bơm, lọc, softener, RO, UV, boiler, cooling tower, Grasso.
-- Model membrane, resin type/volume, vessel configuration và design conditions.
-- Boiler pressure, steam load, feedwater/condensate arrangement.
-- Cooling system metallurgy, heat load, water treatment program.
-- Current chemical COA/SDS, dosing concentration và supplier technical limits.
-- Applicable regulations, permits, internal standards and EHS procedures.
-- Actual operating data, laboratory results, alarm history and maintenance records.
+## 8. Limit classification / Phân loại giới hạn
+Regulatory, Design, OEM, Chemical Supplier and Internal Operating Target must remain distinct. / Giới hạn pháp lý, thiết kế, OEM, nhà cung cấp hóa chất và mục tiêu nội bộ phải được phân biệt rõ. Every revision requires technical review, approval, effective date and training acknowledgement. / Mọi phiên bản phải có thẩm định kỹ thuật, phê duyệt, ngày hiệu lực và xác nhận đào tạo.
 
-## 9. Document governance
-Mọi giới hạn phải phân loại riêng:
-- Regulatory Limit.
-- Design Limit.
-- OEM Limit.
-- Chemical Supplier Limit.
-- Internal Operating Target.
-- Alarm/Action/Shutdown threshold.
-
-Mọi thay đổi phải có revision history, technical review, approver, effective date và training acknowledgement.
-
-## 10. Status
-**Rev 00 — Draft framework.** Đây là kiến trúc chương trình đào tạo, chưa phải tài liệu vận hành được phê duyệt. Các giới hạn, setpoint và hướng dẫn thao tác phải được xác minh theo site-specific documents trước khi phát hành.
+## 9. Status / Trạng thái
+Rev 01 — bilingual framework. This is a training architecture, not an approved operating procedure. / Rev 01 — khung chương trình song ngữ. Đây là kiến trúc đào tạo, không phải quy trình vận hành đã phê duyệt.
